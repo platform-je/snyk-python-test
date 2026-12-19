@@ -1,5 +1,5 @@
 # Imagen base antigua a propósito para las pruebas de Snyk Container.
-FROM python:3.8-slim-buster
+FROM python:3.6
 
 WORKDIR /app
 
